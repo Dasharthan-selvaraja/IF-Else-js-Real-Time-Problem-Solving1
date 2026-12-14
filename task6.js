@@ -22,7 +22,7 @@ switch (vehicle) {
         console.log("Invalid Vehicle");
 }
 
-if (cost > 0) {
+if (vehicle == "Car" || vehicle == "Bike" || vehicle == "Van") {
 
     if (engineProblem && warranty == false) {
         cost = cost + 3000;
@@ -32,5 +32,7 @@ if (cost > 0) {
         cost = cost + 2000;
     }
 
+
+    console.log (vehicle);
     console.log("Final Service Cost: Rs." + cost);
 }

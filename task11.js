@@ -7,6 +7,7 @@
 // let hrApproval = true;
 
 // if (age >= 21 && age <= 35) {
+
 //     if (degree == true) {
 //         if (experience >= 2) {
 //             if (technicalScore >= 70) {
