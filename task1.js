@@ -4,10 +4,10 @@ let seatsAvailable = true;
 let validDate = true;
 let finalPrice = 0;
 
-if (seatsAvailable == true)
+if (validDate == true)
     
     {
-    if (validDate == true)
+    if (seatsAvailable == true)
         
         {
 
