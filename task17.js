@@ -1,35 +1,61 @@
-let ticket = true;
-let passport = true;
-let flight = "International";
-let weight = 35;
-let prohibited = false;
-let deadline = true;
-let limit = 0;
+let flightType = "International";
+let ticketValid = true;
+let passportVerified = true;
+let baggageWeight = 35;
+let prohibitedItems = false;
+let beforeDeadline = true;
+
+let weightLimit = 0;
 let extraCharge = 0;
 
-switch (flight) {
-    case "Domestic":
-        limit = 20;
-        break;
+if (ticketValid == true) {
 
-    case "International":
-        limit = 30;
-        break;
+    if (passportVerified == true) {
 
-    default:
-        console.log("Invalid Flight");
-}
+        if (prohibitedItems == false) {
 
-if (ticket == true && passport == true && prohibited == false && deadline == true && limit > 0) {
+            if (beforeDeadline == true) {
 
-    if (weight > limit) {
-        extraCharge = (weight - limit) * 1000;
+                switch (flightType) {
+
+                    case "Domestic":
+                        weightLimit = 20;
+                        break;
+
+                    case "International":
+                        weightLimit = 30;
+                        break;
+
+                    default:
+                        console.log("Invalid Flight Type");
+                }
+
+                if (flightType == "Domestic" || flightType == "International") {
+
+                    if (baggageWeight > weightLimit) {
+                        extraCharge = (baggageWeight - weightLimit) * 1000;
+                    }
+
+                    console.log("Baggage Check-in Successful");
+                    console.log("Extra Charge: Rs.", extraCharge);
+                }
+
+            }
+            else {
+                console.log("Check-in Deadline Passed");
+            }
+
+        }
+        else {
+            console.log("Baggage Rejected: Prohibited Items");
+        }
+
     }
-
-    console.log("Baggage Check-in Successful");
-    console.log("Extra Charge: Rs.", extraCharge);
+    else {
+        console.log("Passport Verification Failed");
+    }
 
 }
 else {
-    console.log("Baggage Check-in Failed");
+    console.log("Invalid Flight Ticket");
 }
