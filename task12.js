@@ -32,10 +32,10 @@ if (price > 0 && tickets > 0 && tickets <= 5 && tickets <= availableTickets) {
         console.log("Age Must Be 18+");
     }
     else {
-        total = price * tickets;
+        total = price * tickets; 
 
         if (tickets >= 3) {
-            total = total - (total * 5 / 100);
+            total = total - (total * 5 /  100);
         }
 
         console.log("Ticket Purchase Successful");
